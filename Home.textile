@@ -1,1 +1,25 @@
-Welcome to the oUF_Reputation wiki!
+oUF_Reputation displays the current player reputation as a statusbar.
+
+
+h2. Optional sub-elements
+
+h3. Tags
+
+A few basic tags are included:
+* [currep] - Current reputation
+* [maxrep] - Maximum reputation
+* [perrep] - Percentage reputation
+* [standing] - Current standing with watched reputation
+* [reputation] - Name of watched reputation
+
+
+h2. Supported callbacks/hooks
+
+* @Reputation.PreUpdate(Reputation, unit)@
+* @Reputation.Override(self, event, unit)@
+* @Reputation.PostUpdate(Reputation, unit, min, max)@
+
+
+h2. Example
+
+<script src="http://gist.github.com/623243.js"> </script>
