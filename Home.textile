@@ -21,5 +21,24 @@ h2. Supported callbacks/hooks
 
 
 h2. Example
+```lua
+	-- Position and size
+	local Reputation = CreateFrame('StatusBar', nil, self)
+	Reputation:SetPoint('BOTTOM', 0, -50)
+	Reputation:SetHeight(20)
+	Reputation:SetWidth(200)
 
-<script src="http://gist.github.com/623243.js"> </script>
+	-- Text display
+	local Value = Reputation:CreateFontString(nil, 'OVERLAY')
+	Value:SetAllPoints(Reputation)
+	Value:SetFontObject(GameFontHighlight)
+	self:Tag(Value, '[currep] / [maxrep]')
+
+	-- Add a background
+	local bg = Reputation:CreateTexture(nil, 'BACKGROUND')
+	bg:SetAllPoints(Reputation)
+	bg:SetTexture[[Interface\ChatFrame\ChatFrameBackground]]
+
+	-- Register it with oUF
+	self.Reputation = Reputation
+```
