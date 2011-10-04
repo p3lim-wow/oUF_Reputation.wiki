@@ -28,6 +28,9 @@ h2. Example
 	Reputation:SetHeight(20)
 	Reputation:SetWidth(200)
 
+	-- Color the bar by current standing
+	Reputation.colorStanding = true
+
 	-- Text display
 	local Value = Reputation:CreateFontString(nil, 'OVERLAY')
 	Value:SetAllPoints(Reputation)
