@@ -19,6 +19,9 @@ h2. Supported callbacks/hooks
 * @Reputation.Override(self, event, unit)@
 * @Reputation.PostUpdate(Reputation, unit, min, max)@
 
+h2. Notes
+
+Remember to set the plug-in as an optional dependency for the layout
 
 h2. Example
 ```lua
