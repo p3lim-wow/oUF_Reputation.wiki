@@ -24,6 +24,7 @@ h2. Notes
 Remember to set the plug-in as an optional dependency for the layout
 
 h2. Example
+
 ```lua
 	-- Position and size
 	local Reputation = CreateFrame('StatusBar', nil, self)
