@@ -1,16 +1,23 @@
 oUF_Reputation displays the current player reputation as a statusbar.
 
+h2. Reputation bar
+
+A statusbar which displays the player's currently watched reputation.
 
 h2. Optional sub-elements
+
+h3. Reward icon
+
+A texture indicating if the currently watched reputation has a paragon reward bag available.
 
 h3. Tags
 
 A few basic tags are included:
-* [currep] - Current reputation
-* [maxrep] - Maximum reputation
-* [perrep] - Percentage reputation
-* [standing] - Current standing with watched reputation
-* [reputation] - Name of watched reputation
+* [repuration:cur] - Current reputation
+* [reputation:max] - Maximum reputation
+* [reputation:per] - Percentage reputation
+* [reputation:standing] - Current standing with watched reputation
+* [reputation:faction] - Name of watched reputation
 
 
 h2. Supported callbacks/hooks
@@ -31,6 +38,12 @@ h2. Example
 	Reputation:SetPoint('BOTTOM', 0, -50)
 	Reputation:SetHeight(20)
 	Reputation:SetWidth(200)
+
+	-- 
+	local Reward = Reputation:CreateTexture(nil, 'ARTWORK')
+	Reward:SetPoint('RIGHT')
+	Reward:SetSize(15, 18)
+	Reputation.Reward = Reward
 
 	-- Color the bar by current standing
 	Reputation.colorStanding = true
