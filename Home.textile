@@ -10,7 +10,7 @@ h3. Reward icon
 
 A texture indicating if the currently watched reputation has a paragon reward bag available.
 
-h3. Tags
+h2. Tags
 
 A few basic tags are included:
 * [repuration:cur] - Current reputation
