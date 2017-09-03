@@ -63,7 +63,7 @@ h2. Example
 	local Value = Reputation:CreateFontString(nil, 'OVERLAY')
 	Value:SetAllPoints(Reputation)
 	Value:SetFontObject(GameFontHighlight)
-	self:Tag(Value, '[currep] / [maxrep]')
+	self:Tag(Value, '[reputation:cur] / [reputation:max]')
 
 	-- Add a background
 	local bg = Reputation:CreateTexture(nil, 'BACKGROUND')
