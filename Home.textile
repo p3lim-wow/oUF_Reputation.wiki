@@ -1,12 +1,12 @@
 oUF_Reputation displays the current player reputation as a statusbar.
 
-h2. Reputation bar
+h2. Widgets
+
+h4. @Reputation@
 
 A statusbar which displays the player's currently watched reputation.
 
-h2. Optional sub-elements
-
-h4. @Reward@
+h4. @Reputation.Reward@ (optional sub-element)
 
 Widget that will be displayed if a "paragon" faction has a pending reward.
 A default texture will be set if the widget is a texture and a texture has not been set.
