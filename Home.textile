@@ -6,25 +6,35 @@ A statusbar which displays the player's currently watched reputation.
 
 h2. Optional sub-elements
 
-h3. Reward icon
+h4. @Reward@
 
-A texture indicating if the currently watched reputation has a paragon reward bag available.
+Widget that will be displayed if a "paragon" faction has a pending reward.
+A default texture will be set if the widget is a texture and a texture has not been set.
+
+h2. Options
+
+* @colorStanding@ - Boolean that will enable/disable automatic coloring of the bar based on current standing
+* @inAlpha@ - Alpha used when mouse is over the element (defaults to @1@)
+* @outAlpha@ - Alpha used when mouse is outside the element (defaults to @1@)
+* @tooltipAnchor@ - Anchor for the tooltip (defaults to @ANCHOR_BOTTOMRIGHT@)
 
 h2. Tags
 
 A few basic tags are included:
-* [repuration:cur] - Current reputation
-* [reputation:max] - Maximum reputation
-* [reputation:per] - Percentage reputation
-* [reputation:standing] - Current standing with watched reputation
-* [reputation:faction] - Name of watched reputation
+* @[repuration:cur]@ - Current reputation
+* @[reputation:max]@ - Maximum reputation
+* @[reputation:per]@ - Percentage reputation
+* @[reputation:standing]@ - Current standing with watched reputation
+* @[reputation:faction]@ - Name of watched reputation
 
 
-h2. Supported callbacks/hooks
+h2. Supported callbacks/hooks/overrides
 
 * @Reputation.PreUpdate(Reputation, unit)@
 * @Reputation.Override(self, event, unit)@
+* @Experience.OverrideVisibility(self, event, unit)@
 * @Reputation.PostUpdate(Reputation, unit, min, max)@
+* @Reputation.UpdateTooltip(Reputation)@
 
 h2. Notes
 
@@ -38,8 +48,9 @@ h2. Example
 	Reputation:SetPoint('BOTTOM', 0, -50)
 	Reputation:SetHeight(20)
 	Reputation:SetWidth(200)
+	Reputation:EnableMouse(true) -- Enable mouse support for tooltips/fading/clicks
 
-	-- 
+	-- Add a texture widget to display reward status
 	local Reward = Reputation:CreateTexture(nil, 'ARTWORK')
 	Reward:SetPoint('RIGHT')
 	Reward:SetSize(15, 18)
